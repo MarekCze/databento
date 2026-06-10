@@ -1,0 +1,13 @@
+# Real config (may reference local paths); use fetch.example.toml as template
+fetch.toml
+
+# Downloaded market data and manifest
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/

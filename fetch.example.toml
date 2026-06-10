@@ -1,0 +1,16 @@
+# Copy to fetch.toml and edit. fetch.toml is gitignored.
+
+dataset = "GLBX.MDP3"
+schema = "mbo"
+symbol = "ES.c.0"          # calendar-roll front month (continuous symbology)
+stype_in = "continuous"
+output_root = "data"
+
+# Hard spend cap in USD. If the cost preview exceeds this, the tool aborts
+# and there is no override flag.
+budget_cap_usd = 25.0
+
+# Explicit [start, end) date ranges in UTC. The tool never invents ranges.
+[[ranges]]
+start = "2026-03-02"
+end = "2026-03-09"
